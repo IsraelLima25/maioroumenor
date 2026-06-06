@@ -1,0 +1,47 @@
+<div class="container py-5">
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-8 col-lg-6">
+
+      <div class="card shadow">
+        <div class="card-body">
+
+          <h1 class="text-center mb-4">
+            De Maior ou Menor
+          </h1>
+
+          <div class="mb-3">
+            <label
+              for="dataNascimento"
+              class="form-label">
+              Digite a data de nascimento
+            </label>
+
+            <input
+              id="dataNascimento"
+              type="date"
+              class="form-control form-control-lg"
+              [(ngModel)]="dataNascimento">
+          </div>
+
+          <div class="d-grid">
+            <button
+              class="btn btn-primary btn-lg"
+              (click)="calcular()">
+              Calcular
+            </button>
+          </div>
+
+          @if (idadeCalculada !== null) {
+            <div class="alert alert-info text-center mt-4 mb-0">
+              <span class="fw-bold">
+                {{ resultado }}
+              </span>
+            </div>
+          }
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
